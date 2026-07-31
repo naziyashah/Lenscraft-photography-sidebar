@@ -2,6 +2,10 @@
 
 A simple photography-themed sidebar website built using HTML and CSS.
 
+## 🌐 Live Demo
+
+[View Project](https://naziyashah.github.io/Lenscraft-photography-sidebar/)
+
 ## Technologies Used
 - HTML5
 - CSS3
